@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --main-red: hsl(0, 78%, 62%);
+  --main-cyan: hsl(180, 62%, 55%);
+  --main-orange: hsl(34, 97%, 64%);
+  --main-blue: hsl(212, 86%, 64%);
+  --neutral-grey: hsl(234, 12%, 34%);
+  --neutral-light-gray: hsl(212, 6%, 44%);
+  --main-white: hsl(0, 0%, 100%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  padding: 15px;
+}
+
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+.intro {
+  max-width: 550px;
+  margin: 0 auto 4rem;
+  text-align: center;
+}
+
+.intro h1 {
+  font-size: 2rem;
+  line-height: 1.3;
+  color: var(--neutral-grey);
+  font-weight: 200;
+}
+
+.intro h1 span {
+  display: block;
+  font-weight: 600;
+}
+
+.intro p {
+  margin-top: 1rem;
+  color: var(--neutral-light-gray);
+  line-height: 1.7;
+}
+
+.card .first {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--neutral-grey);
+  margin-bottom: 8px;
+}
+.card .second {
+  font-size: 0.8rem;
+  color: var(--neutral-light-gray);
+}
+/*Main Grid */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 1100px;
+  margin: auto;
+  align-items: center;
+}
+
+.supervisor {
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+.team-builder {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.karma {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.calculator {
+  grid-column: 3;
+  grid-row: 1 / 3;
+}
+
+/* card styling*/
+
+.card {
+  background-color: var(--main-white);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.supervisor {
+  border-top: 5px solid var(--main-cyan);
+}
+
+.team-builder {
+  border-top: 5px solid var(--main-red);
+}
+
+.karma {
+  border-top: 5px solid var(--main-orange);
+}
+
+.calculator {
+  border-top: 5px solid var(--main-blue);
+}
+
+@media (max-width: 768px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .supervisor,
+  .team-builder,
+  .karma,
+  .calculator {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
